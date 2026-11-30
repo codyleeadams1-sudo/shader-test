@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "shaderloader",
+  "version": "${version}",
+  "name": "Shader Loader",
+  "description": "Creates a shaderpacks folder, lists packs, and lets you pick one in-game.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.shaderloader.ShaderLoaderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
